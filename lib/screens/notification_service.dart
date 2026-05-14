@@ -6,7 +6,7 @@ class NotificationService {
   static const String _appId = "6eed93c0-d444-4990-9c6d-cc151a557578";
   
   // ⚠️ TESTING ONLY – Move this to Cloud Functions for production!
-  static const String _apiKey = "os_v2_app_n3wzhqguirezbhdnzqkruvlvpd77tut6lspud35ein3wrbzcxksoxphtkikto5fbkonat3jdm3qk2k2yud4iymlmh42it3whsbxfpnq";
+  static const String _apiKey = "os_v2_app_n3wzhqguirezbhdnzqkruvlvpa2pokwnnqlea3efyp5oe2slyvbmx4frl5easihoed3e7hij45w5hb5xrw7mxmldqf5hwx5wjj5jyvq";
 
   /// Send push notification to all users (all installed devices)
   static Future<void> sendToAllUsers({
